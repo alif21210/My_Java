@@ -24,8 +24,6 @@ public class Test {
         obj1.setBalance(22000.0);
         obj1.displayAccount();
 
-
-
     }
 
 }
