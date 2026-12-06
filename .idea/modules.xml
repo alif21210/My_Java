@@ -15,6 +15,7 @@
       <module fileurl="file://$PROJECT_DIR$/StaticVariable/StaticMethod/StaticMethod.iml" filepath="$PROJECT_DIR$/StaticVariable/StaticMethod/StaticMethod.iml" />
       <module fileurl="file://$PROJECT_DIR$/StaticVariable/StaticVariable.iml" filepath="$PROJECT_DIR$/StaticVariable/StaticVariable.iml" />
       <module fileurl="file://$PROJECT_DIR$/StringPack/StringPack.iml" filepath="$PROJECT_DIR$/StringPack/StringPack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Threading/Threading.iml" filepath="$PROJECT_DIR$/Threading/Threading.iml" />
     </modules>
   </component>
 </project>
